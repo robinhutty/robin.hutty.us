@@ -1,7 +1,7 @@
 ---
 title: "MacOS: Configuration"
 date: 2025-07-12
-modified: 2025-09-11T09:56:48
+modified: 2026-10-07T18:19:53
 categories: productivity
 tags: macos
 type: docs
@@ -25,7 +25,7 @@ What is this?
 ### SSH
 
 * Open "System Settings", select "General > Sharing". Under "Advanced", enable "Remote Login".
-* From another machine use 'ssh-copy-id' or otherwise add your SSH Public Key.
+* From another machine use 'ssh-copy-id' or otherwise add an SSH Public Key to `~/.ssh/authorized_keys`.
 * Consider distributing the SSH Host Key to other machines so that I can use `StrictHostKeyChecking=true`.
 
 ### Homebrew
@@ -69,13 +69,20 @@ epub = "Koodo Reader"
 
 Add the new machine to (Ansible) inventory/group(s) and run a Playbook that applies at least the `common` Role, which will install various software packages that I want, dotfiles, etc.
 
+## Sources
+
+There is a handy tool, [mist-cli](https://github.com/ninxsoft/mist-cli), that downloads Firmwares/Installers; I've used it like:
+
+```
+sudo mist download installer --compatible Sequoia package; sudo mist download firmware --compatible Sequoia
+```
 
 ## References
 
 [SIP]: https://support.apple.com/en-us/HT204899
 
 
-[^automation]: At the moment, I'm using [Ansible](https://docs.ansible.com/) for this kind of automation; progress can be see at TODO (VCS repo link).
+[^automation]: At the moment, I'm using [Ansible](https://docs.ansible.com/) for this kind of automation; I've written [about this](../ansible/) and the code can be see at https://github.com/robinhutty/ansible-collection
 [^sequoia]: This is for Mac OS Sequoia (15.x), although much of it should be applicable to (a few?) older and newer releases.
 [^bigsur]: This behaviour started with Mac OSX Big Sur (11.x).
 [^capitan]: This behaviour started with Mac OSX El Capitan (10.11.x).

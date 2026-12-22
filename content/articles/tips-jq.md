@@ -1,7 +1,7 @@
 ---
-title: "Miscellaneous Tips: jq"
+title: "Tips: jq"
 date: 2025-09-22
-modified: 2025-10-28T19:09:59
+modified: 2026-02-11T16:38:30
 categories: productivity
 tags: cli, jq, tips
 type: docs
