@@ -1,7 +1,7 @@
 ---
-title: Vim Tips
+title: "Tips: Vim"
 date: 2025-09-06
-modified: 2025-09-06T14:06:20
+modified: 2026-11-01T16:26:22
 categories: productivity
 tags: vim, editor, tips
 type: docs
@@ -16,7 +16,7 @@ At some point, I decided that I would be well served to learn how to work reason
 
 ### Vim script function for auto-updating modification times in docs
 
-When I'm writing docs, I'm likely using Markdown or AsciiDoc(tor), and I usually want a metadatum to show when it was last modified, so I do not have to rely on filesystem mtime[^stat].
+When I'm writing docs, I'm typically using Markdown or AsciiDoc(tor), and I usually want a metadatum to show when it was last modified, so I do not have to rely on filesystem mtime[^stat].
 
 
 This Vim script function allows vim to auto-update the datetimestamp:

@@ -1,7 +1,7 @@
 ---
-title: Kubernetes Tips
+title: "Tips: Kubernetes"
 date: 2025-09-08
-modified: 2025-09-10T08:57:43
+modified: 2026-02-11T16:38:49
 categories: IaaS
 tags: k8s
 type: docs

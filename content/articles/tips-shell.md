@@ -1,9 +1,9 @@
 ---
-title: Shell Tips
+title: "Tips: Shell"
 date: 2025-09-19
-modified: 2025-09-19T14:32:36
+modified: 2026-02-11T16:39:26
 categories: productivity
-tags: programming, tips
+tags: programming, tips, shell
 type: docs
 draft: true
 ---
@@ -27,6 +27,35 @@ do
 done
 )
 ```
+
+## Timing
+
+###
+
+This is just for quick'n'dirty; probably don't. There are various bugs concerning subsecond precision, changing system clocks, datetime math complexity, and more.
+
+```bash
+start=$(date +%s); <command you want to time>; end=$(date +%s); runtime=$((end-start));
+# echo "Command runtime was: $runtime"
+10
+```
+
+### SECONDS
+
+Bash has a builtin variable, `SECONDS`, which records the number of seconds since the shell started. But a script can reset it, so it's easy to use as a time marker.
+
+
+### Definitions
+
+Real
+: wall clock time - time from start to finish of the call. This is probably what you want for hand-waving - unless you are investigating performance issues/profiling when you probably want 'user+sys'.
+
+User
+: CPU time spent in user-mode (i.e. not kernel) by the process. This excludes CPU time spent by other processes during this process's execution.
+
+Sys
+: CPU time spent in the kernel-mode by the process, syscalls and the like. As with 'user', this is only CPU time used by the process.
+
 
 ## Coping with unreliable execution via retry attempts
 
